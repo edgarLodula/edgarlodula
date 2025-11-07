@@ -40,6 +40,27 @@ const edAssis = {
 
 ---
 
+## 💼 Disponível para Freelance
+
+<div align="center">
+
+### 🚀 Aceito Projetos Freelance!
+
+Estou disponível para trabalhos remotos e projetos pontuais. Se você precisa de:
+
+🔹 **Desenvolvimento de APIs RESTful** escaláveis e seguras  
+🔹 **Automação de processos** e integração de sistemas  
+🔹 **Soluções em Machine Learning** e análise de dados  
+🔹 **Projetos IoT** com ESP32 e sensores  
+🔹 **Consultoria em Cibersegurança** e otimização de código  
+
+[![Disponível](https://img.shields.io/badge/Status-Disponível_para_Freelance-success?style=for-the-badge&logo=freelancer&logoColor=white)](mailto:SEU-EMAIL)
+[![Orçamento](https://img.shields.io/badge/Solicitar-Orçamento_Grátis-blue?style=for-the-badge&logo=telegram&logoColor=white)](SEU-CONTATO)
+
+</div>
+
+---
+
 ## 🛠️ Stack Tecnológica
 
 <div align="center">
